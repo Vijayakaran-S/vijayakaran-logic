@@ -14,7 +14,7 @@ var a=10
   return (
     <>
       <h2>Count: {a}</h2>
-      <button onClick={() => (a=a + 1)}>parent button</button>
+      <button onClick={() => setCount(count + 1)}>parent button</button>
       <ChildComponent handleClick={handleClick} count1={count1}/>
     </>
   );
